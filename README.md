@@ -35,6 +35,9 @@ I'm a 2027 ECE undergraduate interested in **Data Analytics, Python, SQL, and so
 | Tools | Git, GitHub, Google Colab, Microsoft Office |
 
 ## 🚀 Featured Projects
+### Placement Prediction System
+- Developed a Python and Streamlit application to explore placement prediction using machine learning.
+- Integrated a SQLite database and an AI-assisted feature.
 
 ### FinTrust 360 — Financial Customer Complaints & Response Analytics
 - Analyzed 4,975 complaint records after data cleaning and duplicate removal.
@@ -45,10 +48,6 @@ I'm a 2027 ECE undergraduate interested in **Data Analytics, Python, SQL, and so
 - Built a Flask-based application to analyze uploaded CSV, LOG, and TXT security log files.
 - Implemented keyword-based detection, severity classification, repeated-IP checks, and filtering.
 - Added CSV and JSON export options.
-
-### Placement Prediction System
-- Developed a Python and Streamlit application to explore placement prediction using machine learning.
-- Integrated a SQLite database and an AI-assisted feature.
 
 ## 💼 Internship Experience
 

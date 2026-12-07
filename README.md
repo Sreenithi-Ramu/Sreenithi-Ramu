@@ -64,8 +64,21 @@ I'm a 2027 ECE undergraduate interested in **Data Analytics, Python, SQL, and so
 - Data structures and problem solving
 - Applied machine learning
 
-## 📫 Connect
+## 📫 Connect With Me
 
+<p align="left">
+  <a href="https://www.linkedin.com/in/sreenithi-ramu-684170307/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" />
+  </a>
+  <a href="mailto:sreenithirxc@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" />
+  </a>
+  <a href="https://github.com/Sreenithi-Ramu">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+</p>
+
+- **LinkedIn:** [linkedin.com/in/sreenithi-ramu-684170307](https://www.linkedin.com/in/sreenithi-ramu-684170307/)
 - **Email:** [sreenithirxc@gmail.com](mailto:sreenithirxc@gmail.com)
 - **GitHub:** [Sreenithi-Ramu](https://github.com/Sreenithi-Ramu)
 
